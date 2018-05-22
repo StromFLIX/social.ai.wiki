@@ -1,2 +1,0 @@
-Save Twitter entries to Database (RAW). 
-Get new post and update old post every _t minutes, up to _T minutes.
